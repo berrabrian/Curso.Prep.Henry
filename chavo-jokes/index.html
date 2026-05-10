@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chistes con el Chavo del 8</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="barrel-bg"></div>
+
+  <div class="container">
+    <header>
+      <div class="chavo-icon">🧢</div>
+      <h1>Chistes del <span>Chavo del 8</span></h1>
+      <p class="subtitle">¡Fue sin querer queriendo!</p>
+    </header>
+
+    <div class="joke-card" id="jokeCard">
+      <div class="setup" id="setup">
+        Presiona el botón para escuchar un chiste, ¡no se haga maje!
+      </div>
+      <div class="punchline hidden" id="punchline"></div>
+      <div class="reaction hidden" id="reaction"></div>
+    </div>
+
+    <div class="controls">
+      <button id="btnSetup" class="btn btn-primary">
+        🎭 ¡Cuéntame un chiste!
+      </button>
+      <button id="btnPunchline" class="btn btn-secondary hidden">
+        👂 ¿Y el remate?
+      </button>
+      <button id="btnNext" class="btn btn-next hidden">
+        ➡️ Otro chiste
+      </button>
+    </div>
+
+    <div class="score-board">
+      <span>Chistes contados: <strong id="counter">0</strong></span>
+    </div>
+
+    <footer>
+      <p>¡Eso eso eso! 🛢️</p>
+    </footer>
+  </div>
+
+  <div class="speech-bubble hidden" id="bubble"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
